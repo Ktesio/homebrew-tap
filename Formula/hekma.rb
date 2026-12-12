@@ -1,24 +1,24 @@
 class Hekma < Formula
-  desc "Run AI agents like services: supervise their lifecycle, meter real token usage, and enforce dollar budgets."
+  desc "Control plane for agent workloads: run, see and steer AI agents"
   homepage "https://github.com/Ktesio/hekma"
-  version "0.11.0"
+  version "0.12.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/Ktesio/hekma/releases/download/v0.11.0/hekma-v0.11.0-aarch64-apple-darwin.tar.gz"
-      sha256 "3dd19774545dd08f508e870224ab3ff4758d8584564c230c2d3d476c207ebc1e"
+      url "https://github.com/Ktesio/hekma/releases/download/v0.12.0/hekma-v0.12.0-aarch64-apple-darwin.tar.gz"
+      sha256 "3a996e4d6710f45e8f2791c63e70731193ae3fd05c6089bebfc3172f927fae64"
     end
 
     on_intel do
-      url "https://github.com/Ktesio/hekma/releases/download/v0.11.0/hekma-v0.11.0-x86_64-apple-darwin.tar.gz"
-      sha256 "fab1ae39c4b5bb851854e1486233ff26346898ffed2cd0e06468d775cf6830d1"
+      url "https://github.com/Ktesio/hekma/releases/download/v0.12.0/hekma-v0.12.0-x86_64-apple-darwin.tar.gz"
+      sha256 "abc408872197b8333dfa2a7124423e2f7721379ee135a126c622af57239fa83c"
     end
   end
 
   on_linux do
-    url "https://github.com/Ktesio/hekma/releases/download/v0.11.0/hekma-v0.11.0-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "d665f1064fc23f3a609fd777a8ee805cb4eedcfdd2697904f0fc044702d3ca91"
+    url "https://github.com/Ktesio/hekma/releases/download/v0.12.0/hekma-v0.12.0-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "2e9fa011d8c3748a310637c0d12db75471696697e99bd667da007bec3670df2f"
   end
 
   def install
