@@ -2,28 +2,28 @@
 class Ktb < Formula
   desc "Memory, context, model routing and verification for AI coding agents"
   homepage "https://github.com/Ktesio/build"
-  version "0.0.38"
+  version "0.0.39"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/Ktesio/build/releases/download/v0.0.38/ktb-v0.0.38-aarch64-apple-darwin.tar.gz"
-      sha256 "cb292ed6f656a7f40e35eec9e435fd68ebbfbc71263dedfe0e8206e7c429b317"
+      url "https://github.com/Ktesio/build/releases/download/v0.0.39/ktb-v0.0.39-aarch64-apple-darwin.tar.gz"
+      sha256 "227db84930c2dea4651d48965879fa8322b9cb004d399a472a9358119db015c8"
     end
     on_intel do
-      url "https://github.com/Ktesio/build/releases/download/v0.0.38/ktb-v0.0.38-x86_64-apple-darwin.tar.gz"
-      sha256 "4443e7e49afbfce62c3ef0c515ebadfd074532016b9074064e5e56b5b0184aa4"
+      url "https://github.com/Ktesio/build/releases/download/v0.0.39/ktb-v0.0.39-x86_64-apple-darwin.tar.gz"
+      sha256 "2ce9d1c93300cf55729135bb2b276c4df5a85a5336da50007f42f8dfa4704bfa"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Ktesio/build/releases/download/v0.0.38/ktb-v0.0.38-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "8ecb3d105f96af87be6a2b54f9929126edb0b93b7df1af38a4f2f3b0ef3f8803"
+      url "https://github.com/Ktesio/build/releases/download/v0.0.39/ktb-v0.0.39-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "0a9a099e35a8ba06506a73a4b3954f0e4d176bd02a7a0ec691dfba4244372cd0"
     end
     on_intel do
-      url "https://github.com/Ktesio/build/releases/download/v0.0.38/ktb-v0.0.38-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "18d39e53cb866b9b58526af4c65f70fe421352a19a1f158de51ddf8ed575b4d3"
+      url "https://github.com/Ktesio/build/releases/download/v0.0.39/ktb-v0.0.39-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "2d5414f14787453b9f0b4b0c284329bd9e597a713d9a5ed7997fa6ba068ade58"
     end
   end
 
